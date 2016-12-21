@@ -2,3 +2,6 @@ Welcome to the evilprobe wiki!
 
 [How to install metasploit from source](install-metasploit)
 
+
+https://www.cvedetails.com
+https://datamaps.github.io/
